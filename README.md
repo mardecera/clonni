@@ -107,3 +107,7 @@ Para volver a ver esas copias en este equipo, usar `python -m host --home .clona
 - [host/](host/README.md): contrato de la API local y motor de instancias. [tests/](tests/): pruebas Python y ensayo de interfaz.
 - `.clonador/local/`: catálogo SQLite, APK registradas y AVD propios. `--home` permite elegir otro directorio. `.clonador/e2e/` se reserva para la prueba. No borrar estas carpetas si se quieren conservar las copias.
 - [app-legacy/](app-legacy/README.md): proyecto histórico, separado de Gradle y del motor nuevo. No se requiere para compilar ni ejecutar.
+
+## Licencia
+
+clonni se distribuye bajo la [licencia MIT](LICENSE).
