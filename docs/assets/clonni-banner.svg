@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1280" height="344" viewBox="0 0 1280 344" role="img" aria-labelledby="title desc">
+  <title id="title">clonni</title>
+  <desc id="desc">Copias independientes de apps Android. Tres capas apiladas con un signo de suma.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1280" height="344" rx="28"/></clipPath>
+    <linearGradient id="background" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#211951"/>
+      <stop offset=".52" stop-color="#382595"/>
+      <stop offset="1" stop-color="#6553ed"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#a69bff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#6144fc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#13095a" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#1b0669" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#e0dcff" opacity=".21"/>
+    </pattern>
+    <linearGradient id="paper" x2=".5" y2="1">
+      <stop stop-color="#fff"/><stop offset=".55" stop-color="#f8faff"/><stop offset="1" stop-color="#d0d7ff"/>
+    </linearGradient>
+    <linearGradient id="lilac" x2=".2" y2="1">
+      <stop stop-color="#6b55ff"/><stop offset="1" stop-color="#bcbaff"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".25" y2="1">
+      <stop stop-color="#0c8cb8"/><stop offset="1" stop-color="#70ffda"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#100248" stop-opacity=".4"/>
+      <stop offset=".46" stop-color="#221084" stop-opacity=".25"/>
+      <stop offset=".51" stop-color="#fff" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".02"/>
+    </linearGradient>
+    <path id="face" d="M-144-13-28-70Q0-83 28-70L144-13Q170 0 144 13L28 70Q0 83-28 70L-144 13Q-170 0-144-13Z"/>
+    <path id="rim" d="M-157 0v16q0 6.5 13 13l116 57q28 13 56 0l116-57q13-6.5 13-13V0Z"/>
+    <g id="slab">
+      <use xlink:href="#rim" fill="currentColor"/>
+      <use xlink:href="#rim" fill="url(#edge)"/>
+      <use xlink:href="#face" stroke="#fff" stroke-width="2" stroke-opacity=".55"/>
+    </g>
+    <path id="star" d="M0-1Q.08-.08 1 0Q.08.08 0 1Q-.08.08-1 0Q-.08-.08 0-1Z"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="344" fill="url(#background)"/>
+    <ellipse cx="977" cy="170" rx="520" ry="364" fill="url(#glow)"/>
+    <path fill="url(#dots)" d="M520 0h760v344H590L780 160Z"/>
+    <g transform="translate(970 172)" fill="none" stroke="#dbd7ff" stroke-opacity=".22" stroke-width="1.5">
+      <circle r="186"/><circle r="232"/><circle r="290"/>
+      <path d="M-363-178 363 178M-363 178 363-178" stroke-dasharray="5 9"/>
+      <circle cx="-206" cy="-107" r="6" fill="#70f0d1"/>
+      <circle cx="227" cy="49" r="5" fill="#dedbff"/>
+      <circle cx="-177" cy="57" r="4" fill="white"/>
+    </g>
+
+    <!-- Logotipo vectorial de clonni. -->
+    <g transform="translate(60 55) scale(4.35)">
+      <path fill="#70f0d1" d="M7.5 23.6 9.04 22.7 18.5 28Q20 28.8 21.5 28L30.96 22.7 32.5 23.6Q34 24.7 32.5 25.8L21.5 32.2Q20 33 18.5 32.2L7.5 25.8Q6 24.7 7.5 23.6Z"/>
+      <path fill="#fff" d="M7.5 14.4 18.5 8Q20 7.2 21.5 8L32.5 14.4Q34 15.5 32.5 16.6L21.5 23Q20 23.8 18.5 23L7.5 16.6Q6 15.5 7.5 14.4Z"/>
+    </g>
+    <g transform="translate(235 87)" fill="none" stroke="white" stroke-width="21" stroke-linecap="round">
+      <path d="M61 44a30 30 0 1 0 0 42M96 10v85"/>
+      <circle cx="159" cy="65" r="30"/>
+      <path id="n" d="M222 36v59m0-31c0-37 54-41 54-3v34"/>
+      <use xlink:href="#n" x="87"/>
+      <path d="M396 36v59"/>
+      <circle cx="396" cy="6" r="12" stroke="none" fill="#70f0d1"/>
+    </g>
+    <text x="91" y="254" fill="#edeaff" font-family="Arial, Helvetica, sans-serif" font-size="30">Copias independientes de apps Android</text>
+
+    <!-- Capas de la tarjeta de copias. -->
+    <g transform="translate(970 108)">
+      <ellipse cy="167" rx="219" ry="69" fill="url(#shadow)"/>
+      <use xlink:href="#slab" y="110" color="#31dacc" fill="url(#mint)"/>
+      <use xlink:href="#face" transform="translate(0 88) scale(.91)" fill="#362985" opacity=".21"/>
+      <use xlink:href="#slab" y="55" color="#9088ff" fill="url(#lilac)"/>
+      <use xlink:href="#face" transform="translate(0 33) scale(.91)" fill="#322086" opacity=".22"/>
+      <use xlink:href="#slab" color="#c3caff" fill="url(#paper)"/>
+      <path transform="matrix(1 .49 -1 .49 0 0)" d="M-34 0H34M0-34V34" stroke="#5542de" stroke-width="17" stroke-linecap="round"/>
+    </g>
+    <g fill="#fff">
+      <use xlink:href="#star" transform="translate(1135 53) scale(21)"/>
+      <use xlink:href="#star" transform="translate(797 290) scale(14)"/>
+      <use xlink:href="#star" transform="translate(739 166) scale(9)"/>
+      <use xlink:href="#star" transform="translate(1159 273) scale(11)" fill="#70f0d1"/>
+    </g>
+  </g>
+</svg>
